@@ -1,0 +1,6 @@
+interface:
+  display_name: "OpenCode Partner"
+  short_description: "Delegate builds and review feature changes"
+  default_prompt: "Use $opencode-partner to choose a model and plan my build."
+policy:
+  allow_implicit_invocation: false
